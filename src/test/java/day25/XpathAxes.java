@@ -1,0 +1,20 @@
+package day25;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class XpathAxes {
+	
+public static void main(String[] args) {
+		
+		WebDriver driver = new ChromeDriver();
+		
+		driver.get("https://testautomationpractice.blogspot.com/");
+	
+		//self, parent, child, ancestor, descendent, following, preceding, following-sibling- preceding-sibling
+		
+		
+		
+	}
+
+}
